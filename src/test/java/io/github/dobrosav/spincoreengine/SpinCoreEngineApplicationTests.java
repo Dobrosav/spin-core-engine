@@ -1,4 +1,4 @@
-package com.igt.spincoreengine;
+package io.github.dobrosav.spincoreengine;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

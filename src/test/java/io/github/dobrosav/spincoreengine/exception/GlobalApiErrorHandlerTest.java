@@ -1,7 +1,7 @@
-package com.igt.spincoreengine.exception;
+package io.github.dobrosav.spincoreengine.exception;
 
-import com.igt.spincoreengine.api.model.response.ErrorResponse;
-import com.igt.spincoreengine.utils.ErrorMessages;
+import io.github.dobrosav.spincoreengine.api.model.response.ErrorResponse;
+import io.github.dobrosav.spincoreengine.utils.ErrorMessages;
 import org.junit.jupiter.api.Test;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

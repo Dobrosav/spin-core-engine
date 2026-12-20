@@ -1,7 +1,7 @@
-package com.igt.spincoreengine.service;
+package io.github.dobrosav.spincoreengine.service;
 
-import com.igt.spincoreengine.api.model.response.SpinResponse;
-import com.igt.spincoreengine.model.WinningLine;
+import io.github.dobrosav.spincoreengine.api.model.response.SpinResponse;
+import io.github.dobrosav.spincoreengine.model.WinningLine;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;

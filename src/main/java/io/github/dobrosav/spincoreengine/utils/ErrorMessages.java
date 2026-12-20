@@ -1,4 +1,4 @@
-package com.igt.spincoreengine.utils;
+package io.github.dobrosav.spincoreengine.utils;
 
 public interface ErrorMessages {
 

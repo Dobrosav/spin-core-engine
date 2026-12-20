@@ -1,14 +1,14 @@
-package com.igt.spincoreengine.api;
+package io.github.dobrosav.spincoreengine.api;
 
-import com.igt.spincoreengine.api.model.request.DepositRequest;
-import com.igt.spincoreengine.api.model.response.BalanceResponse;
-import com.igt.spincoreengine.api.model.response.DepositResponse;
-import com.igt.spincoreengine.api.model.response.SpinResponse;
-import com.igt.spincoreengine.exception.GlobalApiErrorHandler;
-import com.igt.spincoreengine.exception.ServiceException;
-import com.igt.spincoreengine.model.WinningLine;
-import com.igt.spincoreengine.service.PlayerService;
-import com.igt.spincoreengine.service.SpinService;
+import io.github.dobrosav.spincoreengine.api.model.request.DepositRequest;
+import io.github.dobrosav.spincoreengine.api.model.response.BalanceResponse;
+import io.github.dobrosav.spincoreengine.api.model.response.DepositResponse;
+import io.github.dobrosav.spincoreengine.api.model.response.SpinResponse;
+import io.github.dobrosav.spincoreengine.exception.GlobalApiErrorHandler;
+import io.github.dobrosav.spincoreengine.exception.ServiceException;
+import io.github.dobrosav.spincoreengine.model.WinningLine;
+import io.github.dobrosav.spincoreengine.service.PlayerService;
+import io.github.dobrosav.spincoreengine.service.SpinService;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;

@@ -1,4 +1,4 @@
-package com.igt.spincoreengine.model;
+package io.github.dobrosav.spincoreengine.model;
 
 import io.swagger.v3.oas.annotations.media.Schema;
 

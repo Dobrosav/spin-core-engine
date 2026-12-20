@@ -1,4 +1,4 @@
-package com.igt.spincoreengine.api.model.response;
+package io.github.dobrosav.spincoreengine.api.model.response;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import io.swagger.v3.oas.annotations.media.Schema;

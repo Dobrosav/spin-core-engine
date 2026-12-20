@@ -8,7 +8,7 @@
         <version>4.0.7</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.igt</groupId>
+    <groupId>io.github.dobrosav</groupId>
     <artifactId>spin-core-engine</artifactId>
     <version>0.0.1</version>
     <name/>

@@ -1,4 +1,4 @@
-package com.igt.spincoreengine.exception;
+package io.github.dobrosav.spincoreengine.exception;
 
 import java.util.stream.Collectors;
 
@@ -16,8 +16,8 @@ import org.springframework.web.bind.annotation.ResponseBody;
 import org.springframework.web.servlet.NoHandlerFoundException;
 import org.springframework.web.servlet.resource.NoResourceFoundException;
 
-import com.igt.spincoreengine.api.model.response.ErrorResponse;
-import com.igt.spincoreengine.utils.ErrorMessages;
+import io.github.dobrosav.spincoreengine.api.model.response.ErrorResponse;
+import io.github.dobrosav.spincoreengine.utils.ErrorMessages;
 
 import jakarta.validation.ConstraintViolation;
 import jakarta.validation.ConstraintViolationException;

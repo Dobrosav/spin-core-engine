@@ -1,6 +1,6 @@
-package com.igt.spincoreengine.api.model.request;
+package io.github.dobrosav.spincoreengine.api.model.request;
 
-import com.igt.spincoreengine.utils.ErrorMessages;
+import io.github.dobrosav.spincoreengine.utils.ErrorMessages;
 import io.swagger.v3.oas.annotations.media.Schema;
 import jakarta.validation.constraints.Max;
 import jakarta.validation.constraints.Min;

@@ -1,4 +1,4 @@
-package com.igt.spincoreengine;
+package io.github.dobrosav.spincoreengine;
 
 import org.springframework.boot.testcontainers.service.connection.ServiceConnection;
 import org.testcontainers.containers.MySQLContainer;

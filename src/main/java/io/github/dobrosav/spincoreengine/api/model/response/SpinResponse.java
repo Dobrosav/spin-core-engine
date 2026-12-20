@@ -1,6 +1,6 @@
-package com.igt.spincoreengine.api.model.response;
+package io.github.dobrosav.spincoreengine.api.model.response;
 
-import com.igt.spincoreengine.model.WinningLine;
+import io.github.dobrosav.spincoreengine.model.WinningLine;
 import io.swagger.v3.oas.annotations.media.Schema;
 
 import java.io.Serializable;

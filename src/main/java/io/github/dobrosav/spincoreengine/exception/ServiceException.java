@@ -1,4 +1,4 @@
-package com.igt.spincoreengine.exception;
+package io.github.dobrosav.spincoreengine.exception;
 
 import org.springframework.http.HttpStatus;
 

@@ -1,13 +1,13 @@
-package com.igt.spincoreengine.api;
+package io.github.dobrosav.spincoreengine.api;
 
-import com.igt.spincoreengine.api.model.request.DepositRequest;
-import com.igt.spincoreengine.api.model.request.SpinRequest;
-import com.igt.spincoreengine.api.model.response.BalanceResponse;
-import com.igt.spincoreengine.api.model.response.DepositResponse;
-import com.igt.spincoreengine.api.model.response.ErrorResponse;
-import com.igt.spincoreengine.api.model.response.SpinResponse;
-import com.igt.spincoreengine.service.PlayerService;
-import com.igt.spincoreengine.service.SpinService;
+import io.github.dobrosav.spincoreengine.api.model.request.DepositRequest;
+import io.github.dobrosav.spincoreengine.api.model.request.SpinRequest;
+import io.github.dobrosav.spincoreengine.api.model.response.BalanceResponse;
+import io.github.dobrosav.spincoreengine.api.model.response.DepositResponse;
+import io.github.dobrosav.spincoreengine.api.model.response.ErrorResponse;
+import io.github.dobrosav.spincoreengine.api.model.response.SpinResponse;
+import io.github.dobrosav.spincoreengine.service.PlayerService;
+import io.github.dobrosav.spincoreengine.service.SpinService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.Parameter;
 import io.swagger.v3.oas.annotations.media.Content;

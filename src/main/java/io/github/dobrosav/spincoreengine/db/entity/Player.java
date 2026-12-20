@@ -1,4 +1,4 @@
-package com.igt.spincoreengine.db.entity;
+package io.github.dobrosav.spincoreengine.db.entity;
 
 import jakarta.persistence.*;
 

@@ -1,7 +1,7 @@
-package com.igt.spincoreengine.db.repository;
+package io.github.dobrosav.spincoreengine.db.repository;
 
-import com.igt.spincoreengine.AbstractIntegrationTest;
-import com.igt.spincoreengine.db.entity.Player;
+import io.github.dobrosav.spincoreengine.AbstractIntegrationTest;
+import io.github.dobrosav.spincoreengine.db.entity.Player;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
