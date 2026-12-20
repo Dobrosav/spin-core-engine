@@ -1,4 +1,4 @@
-package com.igt.spincoreengine;
+package io.github.dobrosav.spincoreengine;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

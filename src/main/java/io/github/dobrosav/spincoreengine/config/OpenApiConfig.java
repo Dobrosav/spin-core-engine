@@ -1,4 +1,4 @@
-package com.igt.spincoreengine.config;
+package io.github.dobrosav.spincoreengine.config;
 
 import io.swagger.v3.oas.annotations.OpenAPIDefinition;
 import io.swagger.v3.oas.annotations.info.Contact;
